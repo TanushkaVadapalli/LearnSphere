@@ -1,0 +1,772 @@
+
+.instructor-dashboard {
+  display: flex;
+  min-height: 100vh;
+  background: #f1f5f9;
+  color: #0f172a;
+  font-family: Arial, sans-serif;
+}
+
+
+.instructor-sidebar {
+  width: 250px;
+  min-height: 100vh;
+  background: #0f172a;
+  color: white;
+  padding: 25px 18px;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  flex-shrink: 0;
+}
+
+
+.instructor-sidebar h2 {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 22px;
+  margin-bottom: 40px;
+}
+
+.instructor-sidebar nav {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.instructor-sidebar nav a,
+.instructor-sidebar button {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 13px;
+  color: #cbd5e1;
+  text-decoration: none;
+  border: none;
+  background: transparent;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 14px;
+}
+
+.instructor-sidebar nav a.active,
+.instructor-sidebar nav a:hover {
+  background: #14b8a6;
+  color: #0f172a;
+}
+
+.instructor-sidebar button {
+  margin-top: 30px;
+  color: white;
+}
+
+.instructor-sidebar button:hover {
+  background: #334155;
+}
+
+.instructor-main {
+  flex: 1;
+  padding: 35px;
+  min-width: 0;
+}
+
+.instructor-header,
+.section-heading {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+.instructor-header h1 {
+  font-size: 28px;
+}
+
+.instructor-header p,
+.instructor-welcome p {
+  color: #64748b;
+  margin-top: 8px;
+}
+
+.instructor-profile {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  background: white;
+  padding: 12px 18px;
+  border-radius: 10px;
+}
+
+.instructor-welcome {
+  background: #0f172a;
+  color: white;
+  padding: 28px;
+  border-radius: 14px;
+  margin: 30px 0;
+}
+
+.instructor-welcome p {
+  color: #cbd5e1;
+  line-height: 1.6;
+}
+
+.instructor-stats {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+}
+
+.instructor-stat-card {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.instructor-stat-card svg {
+  color: #14b8a6;
+  width: 25px;
+  height: 25px;
+}
+
+.instructor-stat-card p {
+  color: #64748b;
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.instructor-stat-card h2 {
+  font-size: 28px;
+}
+
+.instructor-section,
+.instructor-quick-actions {
+  margin-top: 35px;
+}
+
+.add-course-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #14b8a6;
+  color: #0f172a;
+  border: none;
+  padding: 11px 16px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.instructor-course-list {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.instructor-course-card,
+.upcoming-assessment {
+  background: white;
+  padding: 22px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.instructor-course-card p,
+.upcoming-assessment p {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  color: #64748b;
+  margin-top: 12px;
+  font-size: 13px;
+}
+
+.instructor-course-card span,
+.upcoming-assessment span {
+  color: #0f766e;
+  background: #ccfbf1;
+  padding: 7px 10px;
+  border-radius: 20px;
+  font-size: 12px;
+}
+
+.quick-action-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 18px;
+  margin-top: 20px;
+}
+
+.quick-action-grid button {
+  background: white;
+  border: none;
+  border-radius: 12px;
+  padding: 22px 12px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  color: #0f172a;
+  cursor: pointer;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.05);
+}
+
+.quick-action-grid button svg {
+  color: #14b8a6;
+  width: 26px;
+  height: 26px;
+}
+
+.quick-action-grid button:hover,
+.add-course-btn:hover {
+  transform: translateY(-2px);
+}
+
+.upcoming-assessment {
+  margin-top: 15px;
+}
+
+@media (max-width: 1000px) {
+  .instructor-stats,
+  .quick-action-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .instructor-course-list {
+    grid-template-columns: 1fr;
+  }
+}
+
+@media (max-width: 650px) {
+  .instructor-dashboard {
+    flex-direction: column;
+  }
+
+  .instructor-sidebar {
+    width: auto;
+  }
+
+  .instructor-main {
+    padding: 20px;
+  }
+
+  .instructor-stats,
+  .quick-action-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Create Course Modal */
+
+.course-modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(15, 23, 42, 0.65);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  padding: 20px;
+}
+
+.course-modal {
+  background: #ffffff;
+  width: 100%;
+  max-width: 480px;
+  padding: 28px;
+  border-radius: 14px;
+  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.2);
+}
+
+.course-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 24px;
+}
+
+.course-modal-header h2 {
+  margin: 0;
+  color: #0f172a;
+}
+
+.course-modal-close {
+  background: transparent;
+  border: none;
+  cursor: pointer;
+  color: #64748b;
+}
+
+.course-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.course-modal label {
+  font-weight: 600;
+  color: #334155;
+}
+
+.course-modal input,
+.course-modal textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 14px;
+  font-family: inherit;
+  box-sizing: border-box;
+}
+
+.course-modal input:focus,
+.course-modal textarea:focus {
+  outline: none;
+  border-color: #14b8a6;
+}
+
+.course-form-message {
+  color: #dc2626;
+  font-size: 14px;
+}
+
+.course-modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 12px;
+}
+
+.course-cancel-btn,
+.course-submit-btn {
+  padding: 11px 18px;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.course-cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.course-submit-btn {
+  background: #0f172a;
+  color: white;
+}
+
+.course-submit-btn:hover {
+  background: #14b8a6;
+}
+
+.course-submit-btn:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+/* Manage Materials Button */
+
+.course-card-actions {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 15px;
+}
+
+
+/* Manage Materials Popup */
+
+.materials-modal {
+  max-width: 520px;
+  width: 90%;
+}
+
+.materials-course-name {
+  color: #64748b;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+.materials-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.materials-modal form label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.materials-modal form input,
+.materials-modal form textarea {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+}
+
+.materials-modal form input:focus,
+.materials-modal form textarea:focus {
+  outline: none;
+  border-color: #14b8a6;
+  
+
+.materials-modal form input[type="file"] {
+  background: #f8fafc;
+}
+
+.materials-modal form textarea {
+  resize: vertical;
+}
+
+.materials-modal .course-modal-actions {
+  margin-top: 12px;
+}
+}
+
+/* Create Assessment Popup */
+
+.assessment-modal {
+  max-width: 520px;
+  width: 90%;
+}
+
+.assessment-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.assessment-modal form label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 8px;
+}
+
+.assessment-modal form input,
+.assessment-modal form select {
+  width: 100%;
+  padding: 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+  background: white;
+}
+
+.assessment-modal form input:focus,
+.assessment-modal form select:focus {
+  outline: none;
+  border-color: #14b8a6;
+}
+
+/* Add Questions Popup */
+
+.question-modal {
+  max-width: 550px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.question-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.question-modal form label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 5px;
+}
+
+.question-modal form input,
+.question-modal form select,
+.question-modal form textarea {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+  background: white;
+}
+
+.question-modal form input:focus,
+.question-modal form select:focus,
+.question-modal form textarea:focus {
+  outline: none;
+  border-color: #14b8a6;
+}
+
+.question-modal form textarea {
+  resize: vertical;
+}
+
+/* AI Question Generator Popup */
+
+.ai-question-modal {
+  max-width: 500px;
+  width: 90%;
+  max-height: 85vh;
+  overflow-y: auto;
+}
+
+.ai-question-modal form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.ai-question-modal form label {
+  font-weight: 600;
+  color: #334155;
+  margin-top: 5px;
+}
+
+.ai-question-modal form input,
+.ai-question-modal form select {
+  width: 100%;
+  padding: 11px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  box-sizing: border-box;
+  font-size: 14px;
+  font-family: inherit;
+  background: white;
+}
+
+.ai-question-modal form input:focus,
+.ai-question-modal form select:focus {
+  outline: none;
+  border-color: #14b8a6;
+}
+
+.ai-question-modal .course-modal-header h2 {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.ai-info {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 12px;
+  background: #f0fdfa;
+  border: 1px solid #ccfbf1;
+  border-radius: 8px;
+  color: #0f766e;
+  font-size: 13px;
+  line-height: 1.5;
+}
+
+.ai-info svg {
+  flex-shrink: 0;
+  margin-top: 2px;
+}
+
+.ai-info p {
+  margin: 0;
+}
+
+/* Pending AI Questions Review */
+
+.pending-review-modal {
+  width: 92%;
+  max-width: 760px;
+  max-height: 88vh;
+  overflow-y: auto;
+}
+
+.pending-review-toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 12px;
+  margin: 18px 0;
+}
+
+.pending-refresh-btn {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+  padding: 9px 13px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  background: white;
+  cursor: pointer;
+}
+
+.pending-question-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.pending-question-card {
+  padding: 18px;
+  border: 1px solid #e2e8f0;
+  border-radius: 12px;
+  background: #ffffff;
+}
+
+.pending-question-heading {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.pending-question-heading h3 {
+  margin: 8px 0;
+  font-size: 16px;
+  line-height: 1.5;
+}
+
+.pending-number {
+  color: #64748b;
+  font-size: 13px;
+  font-weight: 600;
+}
+
+.pending-status {
+  height: fit-content;
+  padding: 5px 10px;
+  border-radius: 20px;
+  background: #fef3c7;
+  color: #92400e;
+  font-size: 12px;
+  font-weight: 600;
+}
+
+.pending-meta {
+  color: #64748b;
+  font-size: 13px;
+  margin: 8px 0;
+}
+
+.pending-options {
+  margin: 14px 0;
+  padding: 12px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+.pending-options p {
+  margin: 8px 0;
+}
+
+.pending-answer {
+  color: #15803d;
+  font-weight: 600;
+}
+
+.pending-explanation {
+  color: #475569;
+  font-size: 14px;
+}
+
+.pending-action-buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 16px;
+}
+
+.pending-action-buttons button {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 9px 13px;
+  border: none;
+  border-radius: 7px;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+.pending-edit-btn,
+.pending-save-btn {
+  background: #dbeafe;
+  color: #1d4ed8;
+}
+
+.pending-approve-btn {
+  background: #dcfce7;
+  color: #166534;
+}
+
+.pending-reject-btn {
+  background: #fee2e2;
+  color: #b91c1c;
+}
+
+.pending-cancel-btn {
+  background: #e2e8f0;
+  color: #334155;
+}
+
+.pending-empty {
+  text-align: center;
+  padding: 35px 15px;
+  color: #64748b;
+}
+
+.pending-empty svg {
+  color: #16a34a;
+}
+
+.pending-edit-form label {
+  display: block;
+  margin-top: 12px;
+  margin-bottom: 6px;
+  font-weight: 600;
+}
+
+.pending-edit-form input,
+.pending-edit-form textarea,
+.pending-edit-form select {
+  width: 100%;
+  padding: 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 7px;
+  font: inherit;
+  box-sizing: border-box;
+}
+
+.pending-edit-form textarea {
+  resize: vertical;
+}
+
+@media (max-width: 600px) {
+  .pending-review-modal {
+    width: 95%;
+  }
+
+  .pending-question-heading {
+    flex-direction: column;
+  }
+
+  .pending-action-buttons button {
+    flex: 1;
+    justify-content: center;
+  }
+}
+
