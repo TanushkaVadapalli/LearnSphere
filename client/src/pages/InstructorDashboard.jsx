@@ -108,7 +108,7 @@ function InstructorDashboard() {
   const fetchCourses = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/instructor/courses",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/courses",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -135,7 +135,7 @@ function InstructorDashboard() {
   const fetchAssessments = async () => {
     try {
       const response = await fetch(
-        "http://localhost:5000/api/instructor/assessments",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/assessments",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -162,7 +162,7 @@ function InstructorDashboard() {
       setRequestMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/instructor/enrollment-requests",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/enrollment-requests",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -199,7 +199,7 @@ function InstructorDashboard() {
       setRequestMessage("");
 
       const response = await fetch(
-        `http://localhost:5000/api/instructor/enrollment-requests/${requestId}/${action}`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/enrollment-requests/${requestId}/${action}`,
         {
           method: "PATCH",
           headers: {
@@ -233,7 +233,7 @@ function InstructorDashboard() {
   const handlePublishAssessment = async (assessmentId) => {
     try {
       const response = await fetch(
-        `http://localhost:5000/api/instructor/assessments/${assessmentId}/publish`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/assessments/${assessmentId}/publish`,
         {
           method: "PATCH",
           headers: {
@@ -283,7 +283,7 @@ function InstructorDashboard() {
       setFormMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/instructor/courses",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/courses",
         {
           method: "POST",
           headers: {
@@ -347,7 +347,7 @@ function InstructorDashboard() {
       setDeleteCourseMessage("");
 
       const response = await fetch(
-        `http://localhost:5000/api/instructor/courses/${selectedDeleteCourse}`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/courses/${selectedDeleteCourse}`,
         {
           method: "DELETE",
           headers: {
@@ -427,7 +427,7 @@ function InstructorDashboard() {
       formData.append("file", materialFile);
 
       const response = await fetch(
-        `http://localhost:5000/api/instructor/courses/${selectedCourse.course_id}/materials`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/courses/${selectedCourse.course_id}/materials`,
         {
           method: "POST",
           headers: {
@@ -504,7 +504,7 @@ function InstructorDashboard() {
       setAssessmentMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/instructor/assessments",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/assessments",
         {
           method: "POST",
           headers: {
@@ -577,7 +577,7 @@ function InstructorDashboard() {
       setQuestionMessage("");
 
       const response = await fetch(
-        `http://localhost:5000/api/instructor/assessments/${questionAssessment}/questions`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/assessments/${questionAssessment}/questions`,
         {
           method: "POST",
           headers: {
@@ -655,7 +655,7 @@ function InstructorDashboard() {
       setAiMessage("");
 
       const response = await fetch(
-        "http://localhost:5000/api/instructor/ai-questions/generate",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/ai-questions/generate",
         {
           method: "POST",
           headers: {

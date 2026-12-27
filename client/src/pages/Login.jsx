@@ -27,7 +27,7 @@ function Login() {
       setIsLoading(true);
 
       const response = await fetch(
-        "http://localhost:5000/api/auth/login",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/auth/login",
         {
           method: "POST",
           headers: {

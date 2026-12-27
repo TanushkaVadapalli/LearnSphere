@@ -41,7 +41,7 @@ function ManageMaterials() {
       setMessage("");
 
       const response = await fetch(
-        `http://localhost:5000/api/instructor/courses/${courseId}/materials`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/courses/${courseId}/materials`,
         {
           method: "POST",
           headers: {

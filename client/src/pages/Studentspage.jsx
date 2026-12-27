@@ -25,7 +25,7 @@ function StudentsPage({ onBack }) {
       setError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/instructor/students",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/students",
         {
           headers: {
             Authorization: `Bearer ${token}`

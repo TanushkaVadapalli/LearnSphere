@@ -21,7 +21,7 @@ function PendingQuestions({ token, onClose }) {
     explanation: ""
   });
 
-  const API = "http://localhost:5000/api/instructor/assessments";
+  const API = "https://learnsphere-production-a7d021e0.up.railway.app/api/instructor/assessments";
 
   // Fetch pending questions
   const fetchPendingQuestions = async () => {

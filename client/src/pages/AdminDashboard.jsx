@@ -106,7 +106,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/stats",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/stats",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -142,7 +142,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/students",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/students",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -178,7 +178,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/instructors",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/instructors",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -242,7 +242,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/instructors",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/instructors",
         {
           method: "POST",
           headers: {
@@ -303,7 +303,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/courses",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/courses",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -339,7 +339,7 @@ function AdminDashboard() {
       }
 
       const response = await fetch(
-        "http://localhost:5000/api/admin/reports",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/admin/reports",
         {
           headers: {
             Authorization: `Bearer ${token}`

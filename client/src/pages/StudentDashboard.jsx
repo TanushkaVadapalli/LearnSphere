@@ -72,7 +72,7 @@ function StudentDashboard() {
       setCourseError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/student/courses",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/student/courses",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -109,7 +109,7 @@ function StudentDashboard() {
       setAvailableCourseError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/student/available-courses",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/student/available-courses",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -148,7 +148,7 @@ function StudentDashboard() {
       setAssessmentError("");
 
       const response = await fetch(
-        "http://localhost:5000/api/student/assessments",
+        "https://learnsphere-production-a7d021e0.up.railway.app/api/student/assessments",
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -189,7 +189,7 @@ function StudentDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/student/courses/${course.course_id}/enroll`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/student/courses/${course.course_id}/enroll`,
         {
           method: "POST",
           headers: {
@@ -229,7 +229,7 @@ function StudentDashboard() {
     const fetchPerformance = async () => {
       try {
         const response = await fetch(
-          "http://localhost:5000/api/student/performance",
+          "https://learnsphere-production-a7d021e0.up.railway.app/api/student/performance",
           {
             headers: {
               Authorization: `Bearer ${token}`
@@ -271,7 +271,7 @@ function StudentDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/student/courses/${course.course_id}/materials`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/student/courses/${course.course_id}/materials`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -310,7 +310,7 @@ function StudentDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/student/assessments/${assessment.assessment_id}/start`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/student/assessments/${assessment.assessment_id}/start`,
         {
           method: "POST",
           headers: {
@@ -435,7 +435,7 @@ function StudentDashboard() {
       }));
 
       const response = await fetch(
-        `http://localhost:5000/api/student/assessments/${activeAssessment.assessment_id}/submit`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/student/assessments/${activeAssessment.assessment_id}/submit`,
         {
           method: "POST",
           headers: {
@@ -479,7 +479,7 @@ function StudentDashboard() {
 
     try {
       const response = await fetch(
-        `http://localhost:5000/api/student/assessments/${assessment.assessment_id}/result`,
+        `https://learnsphere-production-a7d021e0.up.railway.app/api/student/assessments/${assessment.assessment_id}/result`,
         {
           headers: {
             Authorization: `Bearer ${token}`
@@ -1062,7 +1062,7 @@ function StudentDashboard() {
                     </p>
 
                     <a
-                      href={`http://localhost:5000${material.file_url}`}
+                      href={`https://learnsphere-production-a7d021e0.up.railway.app${material.file_url}`}
                       target="_blank"
                       rel="noopener noreferrer"
                       style={{
